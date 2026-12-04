@@ -1,0 +1,93 @@
+{
+  "title": "Mohaiminul Islam",
+  "subtitle": "Product Manager · Technical Project Manager",
+  "meta": "Dhaka",
+  "intro": "Ride with me through 15 years of building products, one station at a time.",
+  "lang": "en",
+  "line": { "name": "Line M", "color": "#e5412d" },
+  "clock": { "timeZone": "Asia/Dhaka", "label": "Dhaka" },
+  "theme": { "preset": "modern" },
+  "voice": {
+    "lang": "en-GB",
+    "rate": 0.95,
+    "intro": "Welcome aboard Line M. This train follows Mohaiminul Islam through fifteen years of building products. Scroll to board."
+  },
+  "ads": [
+    { "kicker": "Productty", "title": "Ship the product people pay for.", "text": "Product-market fit and go-to-market sprints", "cta": "productty.com", "bg": "#2a5bd7" },
+    { "kicker": "Now boarding", "title": "Hiring a senior product manager?", "text": "Open to Senior, Lead and Technical PM roles.", "cta": "pm.mohaiminulislam@gmail.com", "bg": "#f2b705", "fg": "#121417" }
+  ],
+  "stations": [
+    {
+      "name": "Web Developer", "subtitle": "Life Yard Links · RCIT · a.m. IT Solution", "about": "Life Yard Links, RCIT, a.m. IT Solution, SK Print Design (UK)", "meta": "2011-2013", "color": "#1c9a8f",
+      "image": "images/station-01.jpg", "imageCaption": "First code: school, payroll and buying-house systems",
+      "detailsLabel": "Responsibilities",
+      "details": ["Built school, payroll and buying-house management systems", "Taught web application development at RCIT", "Cut database query time by 37% for a UK print company"],
+      "voice": "It started with code: management systems for schools, payroll and buying houses, and teaching web development."
+    },
+    {
+      "name": "Software Engineer", "subtitle": "weDevs", "meta": "2013-2015", "color": "#2a6fd6",
+      "image": "images/station-02.jpg", "imageCaption": "WooCommerce and Dokan, used on 120,000+ sites",
+      "detailsLabel": "Responsibilities",
+      "details": ["Core contributor to WooCommerce and an early developer on Dokan", "Integrated payment gateways and APIs: 35% better transaction efficiency", "Performance work for 120,000+ active installations"],
+      "voice": "At weDevs he contributed to WooCommerce core and helped build Dokan, for more than one hundred twenty thousand active installations."
+    },
+    {
+      "name": "Project Manager", "subtitle": "weDevs", "meta": "2015-2017", "color": "#d9971a",
+      "image": "images/station-03.jpg", "imageCaption": "120+ projects on budget, schedule and scope",
+      "detailsLabel": "Responsibilities",
+      "details": ["Managed 120+ projects on budget, schedule and scope", "Led 15+ people, with dev teams in India and Australia at once", "Tracked 50+ milestones with 95% delivered on time"],
+      "voice": "Then he moved to managing delivery: more than one hundred twenty projects, with ninety five percent of milestones on time."
+    },
+    {
+      "name": "Product Manager", "subtitle": "Dokan Multivendor · weDevs", "meta": "2018-2022", "color": "#6b4fc8",
+      "image": "images/station-04.jpg", "imageCaption": "150+ releases for 80K+ marketplace owners",
+      "detailsLabel": "Responsibilities",
+      "details": ["Owned strategy, roadmap and 1,000+ user stories", "Shipped 150+ updates for 80K+ marketplace owners", "Ran 1,000+ SQL queries to guide product decisions"],
+      "voice": "As product manager of Dokan Multivendor he owned the roadmap and shipped more than one hundred fifty releases."
+    },
+    {
+      "name": "Product Team Lead", "subtitle": "Dokan and Dokan Cloud · weDevs", "meta": "2023-2025", "color": "#d4552b",
+      "image": "images/station-05.jpg", "imageCaption": "Leading the product team behind Dokan and Dokan Cloud",
+      "detailsLabel": "Responsibilities",
+      "details": ["Managed and mentored a team of product managers", "Reviewed PRDs and specs before engineering", "Led cross-functional product teams"],
+      "voice": "Next, he led the product team behind Dokan and its cloud version, mentoring product managers."
+    },
+    {
+      "name": "Founder and Product Consultant", "subtitle": "Productty", "meta": "2025-now", "color": "#2a5bd7",
+      "image": "images/station-06.jpg", "imageCaption": "Product-market fit and go-to-market sprints",
+      "detailsLabel": "Responsibilities",
+      "details": ["Product-market fit sprints that validate demand before building", "Go-to-market plans that drive real revenue, not vanity metrics", "Partner to SaaS, WordPress plugin and Shopify app teams"],
+      "voice": "He founded Productty, running product-market fit and go-to-market sprints for software teams."
+    },
+    {
+      "name": "Lead Product Manager", "subtitle": "iVendorz · B2B marketplace", "meta": "2025-2026", "color": "#0f8a7e",
+      "image": "images/station-07.jpg", "imageCaption": "AI vendor analytics for a B2B marketplace",
+      "detailsLabel": "Responsibilities",
+      "details": ["Owned vision, roadmap and OKR backlog across 3 workstreams", "Led the AI vendor analytics module and its LLM strategy", "Product-led onboarding that cut time-to-value by 28%"],
+      "voice": "At iVendorz he led product across three workstreams, including AI vendor analytics."
+    },
+    {
+      "name": "Senior Operations Manager", "subtitle": "Ontenet Digital Ltd", "meta": "2026-now", "color": "#18a160",
+      "image": "images/station-08.jpg", "imageCaption": "ERP, web, mobile and AI projects",
+      "detailsLabel": "Responsibilities",
+      "details": ["Delivery across a modular SaaS ERP, web and mobile apps", "Running AI innovation projects", "Setting up team processes, tools and SOPs"],
+      "voice": "Today he runs delivery at Ontenet Digital, across an ERP, web and mobile apps and AI projects."
+    },
+    {
+      "name": "Your Team", "subtitle": "Remote or Dhaka · let's talk", "meta": "Next stop", "color": "#e5412d",
+      "image": "images/station-09.jpg", "imageCaption": "The next station is the one we build together",
+      "detailsLabel": "What I will bring",
+      "details": ["Product strategy and product-market fit", "Roadmaps, PRDs and on-time delivery", "Go-to-market and AI product features"],
+      "voice": "And the next station could be your team. Thanks for riding."
+    }
+  ],
+  "end": {
+    "title": "Next stop: your product.",
+    "text": "Product strategy, roadmaps, delivery and go-to-market for SaaS and marketplace teams.",
+    "links": [
+      { "label": "Email me", "url": "mailto:pm.mohaiminulislam@gmail.com" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/mohaiminulislam1989" },
+      { "label": "Website", "url": "https://mohaiminulislam.com" }
+    ]
+  }
+}

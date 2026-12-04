@@ -1,0 +1,95 @@
+:root{color-scheme:dark;--line:#e5412d;--ink:#eef0f3;--mute:#9aa3ad;--bg:#0b0d11;--card:#151920;--rule:rgba(255,255,255,.1);
+ --fx:Archivo,"Arial Narrow",Arial,ui-sans-serif,system-ui,sans-serif;--fm:"JetBrains Mono",ui-monospace,Menlo,monospace;--ease:cubic-bezier(.16,1,.3,1)}
+*{box-sizing:border-box}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--fx);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.mono{font-family:var(--fm);font-size:12px;letter-spacing:.04em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:2px solid var(--line);outline-offset:3px}
+
+/* preloader: split-flap departures board */
+#pre{display:none}
+.js #pre{display:grid;position:fixed;inset:0;z-index:100;background:#0d0f12;color:#f4f1e8;place-items:center;cursor:pointer;transition:clip-path .9s var(--ease)}
+#pre.done{clip-path:inset(0 0 100% 0)}
+#board{display:grid;gap:8px}
+.row{display:flex;gap:4px}
+.flap{width:clamp(16px,3.4vw,44px);height:clamp(26px,5vw,62px);background:#1b1e24;border-radius:4px;display:grid;place-items:center;font:700 clamp(13px,2.8vw,36px)/1 var(--fm);position:relative;color:#f4f1e8}
+.flap::after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:#0d0f12}
+.flap.r{color:var(--line);filter:brightness(1.35)}
+#pre .meta{position:absolute;bottom:24px;left:24px;right:24px;display:flex;justify-content:space-between;color:#8d939c}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:70;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px max(2.4vw,14px);pointer-events:none}
+header>*{pointer-events:auto}
+.chip{height:44px;min-width:44px;padding:0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.14);background:rgba(10,12,16,.62);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);color:#f1f3f6;font:600 12px var(--fm);letter-spacing:.04em;cursor:pointer;display:inline-flex;align-items:center;gap:9px;text-decoration:none;max-width:62vw}
+.chip:hover{border-color:rgba(255,255,255,.4)}
+.chip[aria-pressed=true]{background:#f1f3f6;color:#0b0d11}
+.brand .rd{width:22px;height:22px;border-radius:50%;border:5px solid var(--line);flex:none}
+.brand b{font:700 13px var(--fx);font-stretch:112%;letter-spacing:.01em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.brand small{color:#9aa3ad;font:600 11px var(--fm);white-space:nowrap}
+#snd i{display:inline-flex;gap:2px;align-items:flex-end;height:12px}
+#snd i b{width:2px;height:4px;background:currentColor;border-radius:1px}
+#snd.on i b{animation:eq 1s ease-in-out infinite}#snd.on i b:nth-child(2){animation-delay:.2s}#snd.on i b:nth-child(3){animation-delay:.4s}
+@keyframes eq{0%,100%{height:3px}50%{height:12px}}
+
+/* the 3D canvas sits behind the pinned ride */
+#metro{position:fixed;inset:0;z-index:0;pointer-events:none}
+#metro canvas{display:block;width:100%!important;height:100%!important}
+main{position:relative;z-index:2}
+#ride{height:100vh;height:100svh;position:relative;overflow:hidden;background:#0b0d11}
+html.three #ride{background:transparent}
+.intro{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;gap:14px;padding:96px max(4vw,16px) 104px;pointer-events:none}
+.intro>*{pointer-events:auto}
+.intro h1{margin:0;font:800 clamp(44px,8.5vw,132px)/.92 var(--fx);font-stretch:112%;letter-spacing:-.01em;color:#fff;max-width:14ch}
+.intro p{margin:0;font:500 clamp(18px,2.2vw,28px)/1.3 var(--fx);color:#e3e7ec;max-width:34ch}
+html.three .intro h1,html.three .intro p{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.board-cta{display:inline-flex;align-items:center;gap:12px;color:#fff;background:rgba(10,12,16,.62);padding:7px 18px 7px 7px;border-radius:99px;border:1px solid rgba(255,255,255,.16);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);cursor:pointer;font:700 15px var(--fx);font-stretch:112%;min-height:44px}
+.board-cta i{width:32px;height:32px;border-radius:50%;background:var(--line);display:grid;place-items:center;font-style:normal;animation:nudge 2.4s var(--ease) infinite}
+@keyframes nudge{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(4px)}}
+.ride-top{position:absolute;top:76px;left:max(2.4vw,14px);z-index:2;max-width:calc(100vw - 28px)}
+.pill{display:inline-block;padding:10px 15px;border-radius:99px;background:rgba(10,12,16,.68);color:#f1f3f6;-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.1);transition:opacity .45s;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+
+/* progress line */
+.lp{position:absolute;left:max(4vw,16px);right:max(4vw,16px);bottom:26px;height:34px;z-index:2}
+.lp .trk{position:absolute;left:8px;right:8px;top:15px;height:4px;border-radius:4px;background:rgba(255,255,255,.22)}
+.lp .fill{position:absolute;left:8px;top:15px;height:4px;border-radius:4px;background:var(--line);width:0}
+.lp button{all:unset;cursor:pointer;position:absolute;top:9px;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:#12151b;border:3px solid rgba(255,255,255,.5);transition:border-color .3s,transform .3s}
+.lp button.past{border-color:var(--line)}
+.lp button.on{transform:scale(1.4);border-color:var(--line)}
+.lp button:focus-visible{outline:2px solid var(--line);outline-offset:3px}
+.lp button span{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);font:600 10.5px var(--fm);color:rgba(255,255,255,.82);white-space:nowrap;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.lp .tr{position:absolute;top:6px;width:26px;height:22px;margin-left:-13px;border-radius:7px 11px 11px 7px;background:#fff;border:2px solid #111;box-shadow:inset -8px 0 0 var(--line);pointer-events:none}
+
+/* station list: always for screen readers, visible without JavaScript or WebGL */
+#stops{list-style:none;margin:0;padding:0;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+html:not(.js) #stops,html.no3d #stops{position:relative;width:auto;height:auto;overflow:visible;clip:auto;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px;padding:0 max(4vw,16px) 72px;z-index:3}
+#stops>li{background:var(--card);border:1px solid var(--rule);border-top:5px solid var(--c,var(--line));border-radius:14px;overflow:hidden;color:var(--ink)}
+#stops>li>img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+#stops>li>div{padding:18px}
+#stops h3{font-size:24px;line-height:1.15;margin:8px 0 4px;color:#fff}
+#stops .sub{margin:0;color:#aab2bd;font-weight:600}
+#stops ul{margin:12px 0 0;padding-left:18px;color:#d5dae1;display:grid;gap:6px;font-size:15px;line-height:1.4}
+html:not(.js) #ride,html.no3d #ride{height:auto;overflow:visible}
+html:not(.js) .intro,html.no3d .intro{position:relative;inset:auto;min-height:100vh;min-height:100svh}
+html:not(.js) .lp,html.no3d .lp,html:not(.js) .ride-top,html.no3d .ride-top{display:none}
+
+/* end card */
+#end{position:relative;min-height:100vh;min-height:100svh;display:grid;align-content:center;gap:22px;padding:120px max(6vw,18px);background:radial-gradient(120% 80% at 80% 0%,color-mix(in srgb,var(--line) 22%,transparent),transparent 60%),#0b0d11}
+#end .mono{color:var(--mute)}
+#end h2{margin:0;font:800 clamp(40px,7vw,110px)/.95 var(--fx);font-stretch:112%;letter-spacing:-.01em;max-width:16ch}
+#end p{margin:0;font:400 clamp(17px,1.6vw,22px)/1.5 var(--fx);color:#c9cfd6;max-width:52ch}
+#endL{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid rgba(255,255,255,.2);text-decoration:none;font:700 15px var(--fx);font-stretch:110%}
+.btn.pri{background:var(--line);border-color:var(--line);color:#fff}
+.btn.ghost{color:#c9cfd6}
+.btn:hover{border-color:#fff}
+
+@media (max-width:760px){
+ .brand small{display:none}
+ .ride-top{top:72px}
+ .lp button span{display:none}
+ .lp button.on span{display:block}
+ .intro{padding:84px 16px 96px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

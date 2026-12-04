@@ -1,0 +1,18 @@
+{
+  "title": "From Idea to Launch",
+  "subtitle": "How a software product ships",
+  "meta": "6 stops",
+  "intro": "Every product takes the same line: from a hunch to customers who pay.",
+  "line": { "name": "Launch Line", "color": "#7c4dff" },
+  "theme": { "preset": "night" },
+  "voice": { "rate": 1 },
+  "stations": [
+    { "name": "Idea", "subtitle": "A problem worth solving", "meta": "Week 0", "details": ["Write the problem in one sentence", "Name who has it and how often", "Guess what they use today"], "voice": "Every journey starts with a problem worth solving." },
+    { "name": "Research", "subtitle": "Talk to real people", "meta": "Weeks 1-2", "details": ["Interview ten people who have the problem", "Collect their words, not your pitch", "Look for the pain they already pay to fix"] },
+    { "name": "Prototype", "subtitle": "The cheapest thing that teaches", "meta": "Weeks 3-4", "details": ["Clickable mockup before code", "Test it with five users", "Throw away what nobody used"] },
+    { "name": "Beta", "subtitle": "Real users, real data", "meta": "Months 2-3", "details": ["Ship to a small group", "Measure activation, not sign-ups", "Fix the first-day experience"] },
+    { "name": "Launch", "subtitle": "Go to market", "meta": "Month 4", "details": ["Clear positioning and pricing", "One channel done well", "A launch day plan with owners"] },
+    { "name": "Growth", "subtitle": "Keep the line running", "meta": "Ongoing", "details": ["Retention before acquisition", "Ship small, ship often", "Listen, measure, repeat"], "voice": "And then the line keeps running." }
+  ],
+  "end": { "title": "Your product is next.", "text": "Swap this journey for your own story in journey.json.", "links": [ { "label": "Get Metro Effect", "url": "https://github.com/Mohaiminulislam1989/metro-effect" } ] }
+}
